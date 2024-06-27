@@ -23,4 +23,7 @@
 ### git merge 위주 설정 cmd 명령어
 인텔리제이 터미널에서  git config pull.rebase false 입력해주시면 merge & pull 수월하게 진행
 
+### git pull 에러 시 해결 방안
+pull 땡길 때 오류나면 git clean -f 로 오류 히스토리 삭제 진행
+
    
