@@ -1,4 +1,4 @@
-
+# git commit merge 관련 작업 방법 안내
 
 ## 작업 진행 시 git관련 유의점!
 
@@ -19,4 +19,8 @@
    6. !! (이때 pull 진행하는 경로 유의 본인 브랜치로 pull 하면 안됨) !!
    7. pull 이후 마스터 브랜치 우클릭 후 'merge master into 본인 브랜치' 클릭
    8. 충돌이 났으면 충돌 해결 후 다시 작업 진행 
+
+### git merge 위주 설정 cmd 명령어
+인텔리제이 터미널에서  git config pull.rebase false 입력해주시면 merge & pull 수월하게 진행
+
    
