@@ -77,7 +77,7 @@ CREATE TABLE MY_POKEMON (
 );
 ```
 
-###게시판 파일 업로드 관련 쿼리
+### 게시판 파일 업로드 관련 쿼리
 ```sql
 ALTER TABLE BOARD ADD gid varchar2(45);
 
