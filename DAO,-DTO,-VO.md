@@ -1,4 +1,4 @@
-# 우리 프로그램에서의 DAO, DTO VO
+# 우리 프로그램에서의 DAO, DTO, VO
 
 DAO : Data Access Object - Database에 접근하는 역할을 하는 객체 - mappers
 DTO : Data Transfer Object - 데이터를 전달하기 위한 객체 - RequestData
