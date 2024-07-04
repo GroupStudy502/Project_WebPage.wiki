@@ -1,10 +1,3 @@
-## 작동 순서
-1. request 요청이 들어오면 DispatcherServlet가 apiController 클래스의 `random()`메서드로 라우팅
-2. APiController의 `random()`메서드가 PokemonInfoService의 `getRandom()` 메서드 호출
-3. PokemonInfoService의 `getRandom()` 메서드가 PokemonMapper의 `getRandom()` 메서드를 호출
-4. PokemonMapper는 `SELECT * FROM (SELECT ROWNUM NUM, P.* FROM POKEMON P ORDER BY DBMS_RANDOM.VALUE(0, 2000)) WHERE ROWNUM = 1` SQL 쿼리를 실행하여 데이터베이스에서 랜덤 포켓몬을 가져옵니다.
-5. PokemonInfoService의 `convertRawData(data)` 메서드가 raw 데이터를 Pokemon 객체로 변환하고 이를 PokemonDetail 객체에 setup
-6. ApiController의 `random()` 메서드가 PokemonDetail 객체를 반환
 ## 뽑기 기능의 핵심코드 
 1. PokemonInfoService
 ```java
@@ -50,3 +43,10 @@ public PokemonDetail random() {
  3) 정상 작동 시 PokemonDetail 객체로 반환
 ```
 
+## 작동 순서
+1. request 요청이 들어오면 DispatcherServlet가 apiController 클래스의 `random()`메서드로 라우팅
+2. APiController의 `random()`메서드가 PokemonInfoService의 `getRandom()` 메서드 호출
+3. PokemonInfoService의 `getRandom()` 메서드가 PokemonMapper의 `getRandom()` 메서드를 호출
+4. PokemonMapper는 `SELECT * FROM (SELECT ROWNUM NUM, P.* FROM POKEMON P ORDER BY DBMS_RANDOM.VALUE(0, 2000)) WHERE ROWNUM = 1` SQL 쿼리를 실행하여 데이터베이스에서 랜덤 포켓몬을 가져옵니다.
+5. PokemonInfoService의 `convertRawData(data)` 메서드가 raw 데이터를 Pokemon 객체로 변환하고 이를 PokemonDetail 객체에 setup
+6. ApiController의 `random()` 메서드가 PokemonDetail 객체를 반환
