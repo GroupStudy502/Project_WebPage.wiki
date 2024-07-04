@@ -1,7 +1,10 @@
 # 게시판 본문 작성 용 에디터 붙이기와 파일 첨부 기능을 위한 javascript 핵심 코드 
 
+
 게시판 본문 작성용 textarea 태그의 아이디가 artBody 이므로 도큐먼트의 DOMContentLoaded 에 리스너가 동작해서  에디터요소를 만들어준다.
+
 class가 file-upload 인 버튼의 클릭이벤트에 파일업로드 기능을 아래 코드와 같이 붙인다 
+
 
 ```js
 window.addEventListener("DOMContentLoaded", function() {
