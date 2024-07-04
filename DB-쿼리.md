@@ -93,4 +93,7 @@ CREATE TABLE FILE_INFO (
 );
 
 CREATE SEQUENCE seq_file_info;
+
+UPDATE board SET gid = '11' WHERE gid is null;
+
 ```
