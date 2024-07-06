@@ -38,6 +38,15 @@ CREATE TABLE POKEMON (
 );
 ```
 
+### 마이포켓몬 테이블 추가
+```sql
+CREATE TABLE MY_POKEMON (
+   USER_NO NUMBER(11),
+   SEQ NUMBER(11),
+   PRIMARY KEY(USER_NO, SEQ)
+);
+```
+
 ### 게시판 테이블 생성
 ```sql
 CREATE TABLE BOARD (
@@ -52,14 +61,6 @@ CREATE TABLE BOARD (
 );
 
 CREATE SEQUENCE SEQ_BOARD;
-```
-### 마이포켓몬 테이블 추가
-```sql
-CREATE TABLE MY_POKEMON (
-   USER_NO NUMBER(11),
-   SEQ NUMBER(11),
-   PRIMARY KEY(USER_NO, SEQ)
-);
 ```
 
 ### 게시판 파일 업로드 관련 쿼리
