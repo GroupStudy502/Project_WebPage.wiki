@@ -38,7 +38,7 @@ CREATE TABLE POKEMON (
 );
 ```
 
-### 마이포켓몬 테이블 추가
+### 마이포켓몬 테이블 생성(랜덤 포켓몬 뽑기 데이터 저장)
 ```sql
 CREATE TABLE MY_POKEMON (
    USER_NO NUMBER(11),
