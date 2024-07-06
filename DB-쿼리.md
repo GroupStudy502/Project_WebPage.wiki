@@ -62,9 +62,8 @@ CREATE TABLE BOARD (
 
 CREATE SEQUENCE SEQ_BOARD;
 
-UPDATE board SET gid = '11' WHERE gid is null;
-
 ALTER TABLE BOARD ADD gid varchar2(45);
+UPDATE board SET gid = '11' WHERE gid is null;
 ```
 
 ### 게시판 파일 업로드 관련 쿼리
